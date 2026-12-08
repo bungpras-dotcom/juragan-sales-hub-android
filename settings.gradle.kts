@@ -15,4 +15,3 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "JuraganSalesHub"
-include(":app")
